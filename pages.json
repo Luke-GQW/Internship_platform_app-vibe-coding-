@@ -1,0 +1,137 @@
+{
+  "pages": [
+    {
+      "path": "pages/common/index",
+      "style": {
+        "navigationBarTitleText": "实习管理平台"
+      }
+    },
+    {
+      "path": "pages/common/login",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/common/register",
+      "style": {
+        "navigationBarTitleText": "注册"
+      }
+    },
+    {
+      "path": "pages/student/internship",
+      "style": {
+        "navigationBarTitleText": "实习信息"
+      }
+    },
+    {
+      "path": "pages/student/material",
+      "style": {
+        "navigationBarTitleText": "实习材料"
+      }
+    },
+    {
+      "path": "pages/student/dailylog",
+      "style": {
+        "navigationBarTitleText": "实习日志"
+      }
+    },
+    {
+      "path": "pages/student/weeklyreport",
+      "style": {
+        "navigationBarTitleText": "周报"
+      }
+    },
+    {
+      "path": "pages/student/feedback",
+      "style": {
+        "navigationBarTitleText": "反馈"
+      }
+    },
+    {
+      "path": "pages/student/score",
+      "style": {
+        "navigationBarTitleText": "成绩"
+      }
+    },
+    {
+      "path": "pages/student/profile",
+      "style": {
+        "navigationBarTitleText": "个人信息"
+      }
+    },
+    {
+      "path": "pages/teacher/dashboard",
+      "style": {
+        "navigationBarTitleText": "教师工作台"
+      }
+    },
+    {
+      "path": "pages/teacher/assessment",
+      "style": {
+        "navigationBarTitleText": "成绩评定"
+      }
+    },
+    {
+      "path": "pages/teacher/review",
+      "style": {
+        "navigationBarTitleText": "审核"
+      }
+    },
+    {
+      "path": "pages/teacher/studentlist",
+      "style": {
+        "navigationBarTitleText": "学生列表"
+      }
+    },
+    {
+      "path": "pages/teacher/studentdetail",
+      "style": {
+        "navigationBarTitleText": "学生详情"
+      }
+    },
+    {
+      "path": "pages/enterprise/applicationlist",
+      "style": {
+        "navigationBarTitleText": "申请处理"
+      }
+    },
+    {
+      "path": "pages/enterprise/evaluation",
+      "style": {
+        "navigationBarTitleText": "学生评价"
+      }
+    },
+    {
+      "path": "pages/enterprise/joblist",
+      "style": {
+        "navigationBarTitleText": "岗位管理"
+      }
+    },
+    {
+      "path": "pages/enterprise/mentorlist",
+      "style": {
+        "navigationBarTitleText": "导师管理"
+      }
+    },
+    {
+      "path": "pages/enterprise/profile",
+      "style": {
+        "navigationBarTitleText": "企业信息"
+      }
+    },
+    {
+      "path": "pages/enterprise/studentlist",
+      "style": {
+        "navigationBarTitleText": "实习学生"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "实习管理平台",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  }
+
+}
